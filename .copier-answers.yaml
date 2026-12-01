@@ -1,6 +1,6 @@
 # Changes here will be overwritten by Copier
-_commit: 25346a4
-_src_path: https://github.com/python-project-templates/base
+_commit: c1fb811
+_src_path: https://github.com/python-project-templates/base.git
 add_docs: true
 add_extension: rustjswasm
 add_pyodide: false
