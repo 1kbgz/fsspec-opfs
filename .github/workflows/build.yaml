@@ -39,11 +39,6 @@ jobs:
             os: macos-26
           - name: windows-2025
             os: windows-2025
-<<<<<<< before updating
-            python: "3.11"
-            target: native
-
-=======
         python:
           - version: "3.11"
             cibuildwheel: "cp311"
@@ -55,7 +50,6 @@ jobs:
 
     env:
       CIBW_BUILD: "${{ matrix.python.cibuildwheel }}-*"
->>>>>>> after updating
 
     steps:
       - name: Checkout
