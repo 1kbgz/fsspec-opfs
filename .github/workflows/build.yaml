@@ -97,7 +97,7 @@ jobs:
           name: dist-browser
           path: js/dist/wheels/*.whl
           if-no-files-found: error
-        if: matrix.name == 'ubuntu-24.04'
+        if: matrix.platform.name == 'ubuntu-24.04'
 
       - name: Build and test Pyodide wheel
         run: make test-pyodide
