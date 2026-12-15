@@ -56,7 +56,7 @@ directory so the WASM URL resolves. The CDN entry is an ES module.
 ```toml
 [dependencies]
 fsspec_opfs = "0.1"
-fsspec_rs = { version = "0.4.1", default-features = false }
+fsspec_rs = { version = "0.6.0", default-features = false }
 ```
 
 ```rust
