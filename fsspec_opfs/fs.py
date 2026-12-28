@@ -6,12 +6,18 @@ import os
 import sys
 import tempfile
 import warnings
+from dataclasses import dataclass
 from importlib import import_module
 from pathlib import Path
 from typing import Any, Self
 
 from fsspec.implementations.local import LocalFileSystem
 from fsspec.spec import AbstractBufferedFile, AbstractFileSystem
+
+
+@dataclass(frozen=True, kw_only=True)
+class OPFSFileSystemOptions:
+    """OPFS uses browser-provided settings and has no backend-specific options."""
 
 
 class OPFSFileSystem(AbstractFileSystem):
@@ -23,6 +29,7 @@ class OPFSFileSystem(AbstractFileSystem):
     """
 
     protocol = "opfs"
+    storage_options_type = OPFSFileSystemOptions
     root_marker = ""
     cachable = False
 
